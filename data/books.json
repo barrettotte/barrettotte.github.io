@@ -328,13 +328,6 @@
     "category": "Game Development, Graphics, and Audio"
   },
   {
-    "title": "Advanced Integrated RPG",
-    "isbn13": "9781583470954",
-    "year": 2010,
-    "author": "Thomas Snyder",
-    "category": "Mainframes"
-  },
-  {
     "title": "Advanced MS-DOS Programming",
     "isbn13": "9780914845775",
     "year": 1988,
@@ -404,16 +397,6 @@
     "year": 1998,
     "author": "Nahin, Paul J.",
     "category": "History of Mathematics"
-  },
-  {
-    "title": "An Introduction to Bioinformatics Algorithms",
-    "isbn13": "9780262101066",
-    "year": 2004,
-    "author": "Jones, Neil C.; Pevzner, Pavel A.",
-    "category": "Computational Biology and Bioinformatics",
-    "tags": [
-      "Scientific Computing"
-    ]
   },
   {
     "title": "An Introduction to Classical Electrodynamics",
@@ -536,13 +519,6 @@
     ]
   },
   {
-    "title": "Ant: The Definitive Guide, 2nd Edition",
-    "isbn13": "9780596006099",
-    "year": 2005,
-    "author": "Holzner, Steve",
-    "category": "Programming Languages"
-  },
-  {
     "title": "Antenna Physics: An Introduction",
     "isbn13": "9781625951359",
     "year": 2022,
@@ -587,27 +563,6 @@
     "year": 2017,
     "author": "Lama, Dalai; Chodron, Thubten",
     "category": "Religion and Mythology"
-  },
-  {
-    "title": "ARM Assembly Language Programming with Raspberry Pi using GCC",
-    "isbn13": "9781970054002",
-    "year": 2018,
-    "author": "Naimi, Sepehr; Naimi, Sarmad; Yaghini, Azalia; Mazidi, Muhammad Ali",
-    "category": "Systems and Low-Level Programming"
-  },
-  {
-    "title": "ARRL General Class License Manual 10th Edition",
-    "isbn13": "9781625951717",
-    "year": 2023,
-    "author": "ARRL Inc.",
-    "category": "Radio, RF, and Antennas"
-  },
-  {
-    "title": "ARRL Ham Radio License Manual 5th Edition",
-    "isbn13": "9781625951557",
-    "year": 2022,
-    "author": "ARRL Inc.",
-    "category": "Radio, RF, and Antennas"
   },
   {
     "title": "Assembler Language Programming for IBM and IBM-Compatible Computers",
@@ -796,13 +751,6 @@
     ]
   },
   {
-    "title": "Beginning DB2: From Novice to Professional",
-    "isbn13": "9781590599426",
-    "year": 2008,
-    "author": "Allen, Grant",
-    "category": "Databases and Data Engineering"
-  },
-  {
     "title": "Bhagavad Gita",
     "isbn13": "9789389432701",
     "year": 2019,
@@ -854,13 +802,6 @@
     "category": "Cyber Security"
   },
   {
-    "title": "Blue Team Field Manual",
-    "isbn13": "9781541016361",
-    "year": 2017,
-    "author": "White, Alan J; Clark, Ben",
-    "category": "Cyber Security"
-  },
-  {
     "title": "Boolean Algebra and Its Applications",
     "isbn13": "9780486477671",
     "year": 2010,
@@ -900,13 +841,6 @@
     "isbn13": "9781835087060",
     "year": 2025,
     "author": "Salvatore Raieli; Gabriele Iuculano",
-    "category": "AI and Data Science"
-  },
-  {
-    "title": "Building LLMs for Production: Enhancing LLM Abilities and Reliability with Prompting, Fine-Tuning, and RAG",
-    "isbn13": "9798324731472",
-    "year": 2024,
-    "author": "Louis-François Bouchard; Louie Peters",
     "category": "AI and Data Science"
   },
   {
@@ -1041,32 +975,11 @@
     ]
   },
   {
-    "title": "Compiler Construction: Principles and Practice",
-    "isbn13": "9780534939724",
-    "year": 1997,
-    "author": "Louden, Kenneth C.",
-    "category": "Compilers, Interpreters, and Operating Systems"
-  },
-  {
     "title": "Compilers: Principles, Techniques, and Tools",
     "isbn13": "9780201100884",
     "year": 1986,
     "author": "Aho, Alfred V.; Sethi, Ravi; Ullman, Jeffrey D.",
     "category": "Compilers, Interpreters, and Operating Systems"
-  },
-  {
-    "title": "CompTIA Security+ Practice Tests: Exam SY0-701",
-    "isbn13": "9781394211388",
-    "year": 2024,
-    "author": "Seidl, David",
-    "category": "Cyber Security"
-  },
-  {
-    "title": "CompTIA Security+ Study Guide Exam SY0-701",
-    "isbn13": "9781394211418",
-    "year": 2024,
-    "author": "Chapple, Mike; Seidl, David",
-    "category": "Cyber Security"
   },
   {
     "title": "Computability, Complexity, and Languages: Fundamentals of Theoretical Computer Science",
@@ -1161,13 +1074,6 @@
     "category": "Computer Architecture and Digital Logic"
   },
   {
-    "title": "Computer Graphics: Principles and Practice",
-    "isbn13": "9780201848403",
-    "year": 1995,
-    "author": "Van Dam, Andries; Feiner, Steven K.; Hughes, John F.",
-    "category": "Game Development, Graphics, and Audio"
-  },
-  {
     "title": "Computer Networking: A Top-Down Approach",
     "isbn13": "9789332585492",
     "year": 2017,
@@ -1240,13 +1146,6 @@
     "category": "Mainframes"
   },
   {
-    "title": "Control Language Programming for the AS/400 (2nd Edition)",
-    "isbn13": "9781882419760",
-    "year": 1997,
-    "author": "Meyers, Bryan; Riehl, Dan",
-    "category": "Mainframes"
-  },
-  {
     "title": "Control Systems Engineering",
     "isbn13": "9780471794752",
     "year": 2007,
@@ -1295,6 +1194,13 @@
     "category": "Scientific Computing"
   },
   {
+    "title": "Dancing with Qubits",
+    "isbn13": "9781837636754",
+    "year": 2024,
+    "author": "Robert S. Sutor",
+    "category": "Quantum Computing"
+  },
+  {
     "title": "Data File Programming in BASIC",
     "isbn13": "9780471083337",
     "year": 1981,
@@ -1302,13 +1208,6 @@
     "tags": [
       "Vintage Computing"
     ]
-  },
-  {
-    "title": "Data Science for Business",
-    "isbn13": "9781449361327",
-    "year": 2013,
-    "author": "Provost, Foster; Fawcett, Tom",
-    "category": "AI and Data Science"
   },
   {
     "title": "Data Science from Scratch: First Principles with Python",
@@ -1465,13 +1364,6 @@
     "category": "Computer Architecture and Digital Logic"
   },
   {
-    "title": "Digital Media Primer (2nd Edition)",
-    "isbn13": "9780132893503",
-    "year": 2012,
-    "author": "Shandar Junaid; Wong, Yue-Ling",
-    "category": "Game Development, Graphics, and Audio"
-  },
-  {
     "title": "Direct-Current Machinery",
     "year": 1952,
     "author": "Siskind",
@@ -1490,6 +1382,13 @@
     "year": 2021,
     "author": "Dick, Philip K.",
     "category": "Fiction"
+  },
+  {
+    "title": "Domain-Specific Small Language Models",
+    "isbn13": "9781633436701",
+    "year": 2025,
+    "author": "Guglielmo Iozzia",
+    "category": "AI and Data Science"
   },
   {
     "title": "Dynamo Electric Machinery Part One",
@@ -1519,14 +1418,11 @@
     ]
   },
   {
-    "title": "Early Greek Science: Thales to Aristotle",
-    "isbn10": "0393005836",
-    "year": 1974,
-    "author": "Lloyd, G. E. R.",
-    "category": "History",
-    "tags": [
-      "History of Technology"
-    ]
+    "title": "Egyptian Book of the Dead",
+    "isbn13": "9781398803695",
+    "year": 2021,
+    "author": "Ea Wallis Budge",
+    "category": "Religion and Mythology"
   },
   {
     "title": "Electrical Engineering Experiments",
@@ -1725,6 +1621,13 @@
     "category": "Electronics and Circuit Design"
   },
   {
+    "title": "Elektricitat Und Magnetismus (Electricity and Magnetism)",
+    "year": 1880,
+    "author": "Bernhard Riemann",
+    "category": "Electromagnetism",
+    "language": "German"
+  },
+  {
     "title": "Elektrische Hochleistungsübertragung",
     "year": 1932,
     "author": "R. Rüdenberg",
@@ -1782,13 +1685,6 @@
     ]
   },
   {
-    "title": "Elements of ML Programming, ML97 Edition",
-    "isbn13": "9780137903870",
-    "year": 1998,
-    "author": "Ullman, Jeffrey",
-    "category": "Programming Languages"
-  },
-  {
     "title": "Elements of Physics",
     "year": 1901,
     "author": "A.P. Gage",
@@ -1835,13 +1731,6 @@
     "isbn13": "9780982692660",
     "year": 2017,
     "author": "Zhu, Yifeng",
-    "category": "Embedded Systems and Microcontrollers"
-  },
-  {
-    "title": "Embedded Systems: Real-Time Operating Systems for Arm Cortex M Microcontrollers",
-    "isbn13": "9781466468863",
-    "year": 2012,
-    "author": "Valvano, Jonathan",
     "category": "Embedded Systems and Microcontrollers"
   },
   {
@@ -2067,13 +1956,6 @@
     "category": "Databases and Data Engineering"
   },
   {
-    "title": "Fishes of the world: An illustrated dictionary",
-    "isbn13": "9780026261807",
-    "year": 1975,
-    "author": "Wheeler, Alwyne C",
-    "category": "Biology"
-  },
-  {
     "title": "For Love of Insects",
     "isbn13": "9780674018273",
     "year": 2005,
@@ -2135,13 +2017,6 @@
     "category": "Computer Architecture and Digital Logic"
   },
   {
-    "title": "Free-Format RPG IV",
-    "isbn13": "9781583474136",
-    "year": 2015,
-    "author": "Martin, Jim",
-    "category": "Mainframes"
-  },
-  {
     "title": "From 0 to 1",
     "isbn10": "0195140257",
     "year": 2002,
@@ -2157,13 +2032,6 @@
     "tags": [
       "History of Technology"
     ]
-  },
-  {
-    "title": "Functional Programming in Scala",
-    "isbn13": "9781617290657",
-    "year": 2014,
-    "author": "Paul Chiusano; Rúnar Bjarnason",
-    "category": "Programming Languages"
   },
   {
     "title": "Fundamentals of Astrodynamics",
@@ -2203,20 +2071,6 @@
     "category": "Biology"
   },
   {
-    "title": "Fundamentals of Physics Volume One, 10th Edition",
-    "isbn13": "9781118233764",
-    "year": 2016,
-    "author": "Jearl Walker",
-    "category": "Physics"
-  },
-  {
-    "title": "Fundamentals of Physics Volume Two, 10th Edition",
-    "isbn13": "9781118233764",
-    "year": 2016,
-    "author": "Jearl Walker",
-    "category": "Physics"
-  },
-  {
     "title": "Fundamentals of Television Engineering",
     "year": 1955,
     "author": "Glasford",
@@ -2233,13 +2087,6 @@
     "isbn13": "9780387065045",
     "year": 1974,
     "author": "Verschuur, Gerrit L.; Kellermann, Kenneth I.",
-    "category": "Astronomy and Astrophysics"
-  },
-  {
-    "title": "Galactic Radio Astronomy",
-    "isbn13": "9789027705020",
-    "year": 1974,
-    "author": "Union Staff International; F. J. Kerr; S. C. Simonson",
     "category": "Astronomy and Astrophysics"
   },
   {
@@ -2283,13 +2130,6 @@
     "year": 2025,
     "author": "Ben Auffarth; Leonid Kuligin",
     "category": "AI and Data Science"
-  },
-  {
-    "title": "Genetics: A Conceptual Approach, 5th Edition",
-    "isbn13": "9781464109461",
-    "year": 2013,
-    "author": "Pierce, Benjamin A.",
-    "category": "Biology"
   },
   {
     "title": "Genghis Khan",
@@ -2369,13 +2209,13 @@
     "category": "Biology"
   },
   {
-    "title": "Greek Science After Aristotle",
-    "isbn10": "0393043711",
-    "year": 1973,
-    "author": "Lloyd, G. E. R",
-    "category": "History",
+    "title": "Grunddragen Af Allmän Fysik (Fundamentals of General Physics)",
+    "year": 1865,
+    "author": "A.H. Fock",
+    "category": "Physics",
+    "language": "Swedish",
     "tags": [
-      "History of Technology"
+      "Antiquarian"
     ]
   },
   {
@@ -2386,13 +2226,6 @@
     "tags": [
       "Vintage Computing"
     ]
-  },
-  {
-    "title": "Guide to RISC Processors: for Programmers and Engineers",
-    "isbn13": "9780387210179",
-    "year": 2005,
-    "author": "Dandamudi, Sivarama P.",
-    "category": "Computer Architecture and Digital Logic"
   },
   {
     "title": "Guns, Germs, and Steel",
@@ -2529,13 +2362,6 @@
     ]
   },
   {
-    "title": "IBM System i APIs at Work",
-    "isbn13": "9781583470695",
-    "year": 2007,
-    "author": "Vining, Bruce; Pence, Doug; Hawkins, Ron",
-    "category": "Mainframes"
-  },
-  {
     "title": "IBM's Early Computers",
     "isbn10": "0262022257",
     "year": 1985,
@@ -2599,13 +2425,6 @@
     "year": 2021,
     "author": "John Francis Rider",
     "category": "Electronics and Circuit Design"
-  },
-  {
-    "title": "Interactive Computer Graphics: A Top-Down Approach with OpenGL (3rd Edition)",
-    "isbn13": "9780201773439",
-    "year": 2002,
-    "author": "Angel, Edward",
-    "category": "Game Development, Graphics, and Audio"
   },
   {
     "title": "Internal Combustion Engine Fundamentals",
@@ -2806,13 +2625,6 @@
     "category": "Nuclear, Particle, and Atomic Physics"
   },
   {
-    "title": "Introduction to Optics (3rd Edition)",
-    "isbn13": "9780131499331",
-    "year": 2006,
-    "author": "Pedrotti, Frank L; Pedrotti, Leno M; Pedrotti, Leno S",
-    "category": "Optics"
-  },
-  {
     "title": "Introduction to Partial Differential Equations: From Fourier Series to Boundary-Value Problems",
     "isbn13": "9780486661582",
     "year": 2010,
@@ -2903,13 +2715,6 @@
     "category": "History"
   },
   {
-    "title": "Java Application Strategies For Iseries And As/400",
-    "isbn13": "9781583470251",
-    "year": 2001,
-    "author": "Don Denoncourt",
-    "category": "Mainframes"
-  },
-  {
     "title": "Journey through Genius: The Great Theorems of Mathematics",
     "isbn13": "9780140147391",
     "year": 1991,
@@ -2995,13 +2800,6 @@
     "category": "Programming Languages"
   },
   {
-    "title": "Learning SciPy for Numerical and Scientific Computing - Second Edition",
-    "isbn13": "9781783987702",
-    "year": 2015,
-    "author": "G., Sergio J. Rojas; Christensen, Erik A; Blanco-Silva, Francisco J.",
-    "category": "Scientific Computing"
-  },
-  {
     "title": "Leibniz on Binary: The Invention of Computer Arithmetic",
     "isbn13": "9780262544344",
     "year": 2022,
@@ -3078,6 +2876,13 @@
     "year": 2024,
     "author": "Paul Iusztin; Maxime Labonne; Alex Vesa",
     "category": "AI and Data Science"
+  },
+  {
+    "title": "LLVM Code Generation A Deep Dive Into Compiler Backend Development",
+    "isbn13": "9781837637782",
+    "year": 2025,
+    "author": "Quentin Colombet",
+    "category": "Compilers, Interpreters, and Operating Systems"
   },
   {
     "title": "Logical Chess: Move By Move",
@@ -3203,24 +3008,11 @@
     "category": "Mainframes"
   },
   {
-    "title": "Mastering the AS/400",
-    "isbn13": "9781583040706",
-    "year": 2000,
-    "author": "Fottral, Jerry",
-    "category": "Mainframes"
-  },
-  {
     "title": "Masters of Space",
     "isbn13": "9781545207536",
     "year": 2017,
     "author": "Walter Kellogg Towers",
     "category": "Electrical Engineering"
-  },
-  {
-    "title": "Mathematical Methods For Digital Computers",
-    "year": 1967,
-    "author": "Ralston; Wilf",
-    "category": "Scientific Computing"
   },
   {
     "title": "Mathematical Statistics with Applications",
@@ -3256,13 +3048,6 @@
     "year": 2006,
     "author": "Jackson, John David",
     "category": "Applied Mathematics"
-  },
-  {
-    "title": "Maven: The Definitive Guide",
-    "isbn13": "9780596517335",
-    "year": 2008,
-    "author": "Sonatype",
-    "category": "Programming Languages"
   },
   {
     "title": "Mechanical Behavior of Materials: Engineering Methods for Deformation, Fracture, and Fatigue (2nd Edition)",
@@ -3328,13 +3113,6 @@
     "category": "Electronics and Circuit Design"
   },
   {
-    "title": "Microprocessor Design Using Verilog HDL",
-    "isbn13": "9780963013354",
-    "year": 2017,
-    "author": "Dalrymple, Monte",
-    "category": "Computer Architecture and Digital Logic"
-  },
-  {
     "title": "Microprocessor Systems Design",
     "isbn13": "9780135814130",
     "year": 1977,
@@ -3379,13 +3157,6 @@
     ]
   },
   {
-    "title": "Modern Compiler Implementation in C",
-    "isbn13": "9780521607650",
-    "year": 2004,
-    "author": "Appel, Andrew W.",
-    "category": "Compilers, Interpreters, and Operating Systems"
-  },
-  {
     "title": "Modern Conceptions of Electricity",
     "year": 1928,
     "author": "Charles R. Gibson",
@@ -3397,13 +3168,6 @@
     "year": 2009,
     "author": "Lathi, B. P.; Ding, Zhi",
     "category": "Control Systems and Signal Processing"
-  },
-  {
-    "title": "Modern Physics",
-    "isbn13": "9780716775508",
-    "year": 2007,
-    "author": "Tipler, Paul A.; Llewellyn, Ralph",
-    "category": "Physics"
   },
   {
     "title": "Modern Processor Design: Fundamentals of Superscalar Processors",
@@ -3425,6 +3189,13 @@
     "year": 2007,
     "author": "Larry Snyder; Wendy Champness",
     "category": "Biology"
+  },
+  {
+    "title": "Molecular Magnetism",
+    "isbn13": "9780486837420",
+    "year": 2021,
+    "author": "Kahn, Olivier",
+    "category": "Electromagnetism"
   },
   {
     "title": "Molecular Quantum Electrodynamics",
@@ -3709,20 +3480,6 @@
     "category": "Applied Mathematics"
   },
   {
-    "title": "Pass Your Amateur Radio General Class Test - The Easy Way: 2019-2023 Edition",
-    "isbn13": "9781796995497",
-    "year": 2019,
-    "author": "K4IA, Craig Buck",
-    "category": "Radio, RF, and Antennas"
-  },
-  {
-    "title": "Pass Your Amateur Radio Technician Class Test - The Easy Way: 2018-2022 Edition",
-    "isbn13": "9781985125643",
-    "year": 2018,
-    "author": "K4IA, Craig Buck",
-    "category": "Radio, RF, and Antennas"
-  },
-  {
     "title": "PC Interrupts: A Programmer's Reference to BIOS, DOS, and Third Party Calls",
     "isbn13": "9780201577976",
     "year": 1991,
@@ -3735,13 +3492,6 @@
     "year": 1990,
     "author": "Marvin Lee Minsky; Seymour Papert",
     "category": "AI and Data Science"
-  },
-  {
-    "title": "Perl One-Liners",
-    "isbn13": "9781593275204",
-    "year": 2013,
-    "author": "Krumins, Peteris",
-    "category": "Programming Languages"
   },
   {
     "title": "Physical Chemistry: A Molecular Approach",
@@ -3871,13 +3621,6 @@
     "category": "Cyber Security"
   },
   {
-    "title": "Practical Parallel Programming",
-    "isbn13": "9780262231862",
-    "year": 1995,
-    "author": "Greg Wilson",
-    "category": "Scientific Computing"
-  },
-  {
     "title": "Practical Reverse Engineering: x86, x64, ARM, Windows Kernel, Reversing Tools, and Obfuscation",
     "isbn13": "9781118787311",
     "year": 2014,
@@ -3972,13 +3715,6 @@
     "category": "Applied Mathematics"
   },
   {
-    "title": "Professional CUDA C Programming",
-    "isbn13": "9781118739327",
-    "year": 2014,
-    "author": "Cheng, John; Grossman, Max; McKercher, Ty",
-    "category": "Scientific Computing"
-  },
-  {
     "title": "Programming Boot Sector Games",
     "isbn13": "9780359816316",
     "year": 2019,
@@ -3990,13 +3726,6 @@
     "isbn13": "9780596003807",
     "year": 2003,
     "author": "Rob Brooks-Bilson",
-    "category": "Programming Languages"
-  },
-  {
-    "title": "Programming Groovy 2",
-    "isbn13": "9781937785307",
-    "year": 2013,
-    "author": "Subramaniam, Venkat",
     "category": "Programming Languages"
   },
   {
@@ -4048,13 +3777,6 @@
     "category": "Scientific Computing"
   },
   {
-    "title": "Programming Perl",
-    "isbn13": "9780596004927",
-    "year": 2012,
-    "author": "Christiansen, Tom; foy, brian d; Wall, Larry; Orwant, Jon",
-    "category": "Programming Languages"
-  },
-  {
     "title": "Programming Techniques for Level II BASIC",
     "year": 1980,
     "author": "Barden, William",
@@ -4094,32 +3816,11 @@
     "category": "AI and Data Science"
   },
   {
-    "title": "Purple Team Field Manual",
-    "isbn13": "9798682974061",
-    "year": 2020,
-    "author": "Bryant, Tim",
-    "category": "Cyber Security"
-  },
-  {
-    "title": "Python Machine Learning, 1st Edition",
-    "isbn13": "9781783555130",
-    "year": 2015,
-    "author": "Raschka, Sebastian",
-    "category": "AI and Data Science"
-  },
-  {
     "title": "QED: The Strange Theory of Light and Matter",
     "isbn13": "9780691024172",
     "year": 1988,
     "author": "Feynman, Richard P.",
     "category": "Quantum Physics"
-  },
-  {
-    "title": "Qshell for Iseries",
-    "isbn13": "9781583470466",
-    "year": 2004,
-    "author": "Holt, Ted; Kulack, Fred",
-    "category": "Mainframes"
   },
   {
     "title": "Quantum Chemistry",
@@ -4238,13 +3939,6 @@
     ]
   },
   {
-    "title": "Red Team Field Manual",
-    "isbn13": "9781494295509",
-    "year": 2014,
-    "author": "Clark, Ben",
-    "category": "Cyber Security"
-  },
-  {
     "title": "Relational Theory for Computer Professionals: What Relational Databases Are Really All About",
     "isbn13": "9781449369439",
     "year": 2013,
@@ -4283,6 +3977,20 @@
     "category": "Computer Architecture and Digital Logic"
   },
   {
+    "title": "Robotics, Vision and Control: Fundamental Algorithms in Python",
+    "isbn13": "9783031064685",
+    "year": 2023,
+    "author": "Corke, Peter I.",
+    "category": "Embedded Systems and Microcontrollers"
+  },
+  {
+    "title": "ROS 2 for Beginners: Create ROS 2 Applications From Scratch With Python and C++",
+    "isbn13": "9781835881408",
+    "year": 2024,
+    "author": "Renard, Edouard",
+    "category": "Embedded Systems and Microcontrollers"
+  },
+  {
     "title": "RPG II, RPG III, and RPG/400",
     "isbn13": "9780878352463",
     "year": 1990,
@@ -4291,13 +3999,6 @@
     "tags": [
       "Vintage Computing"
     ]
-  },
-  {
-    "title": "RPG TnT",
-    "isbn13": "9781583473641",
-    "year": 2011,
-    "author": "Cozzi, Bob",
-    "category": "Mainframes"
   },
   {
     "title": "Sapiens A Brief History of Humankind",
@@ -4312,13 +4013,6 @@
     "year": 2010,
     "author": "Maral, Gerard; Bousquet, Michel",
     "category": "Radio, RF, and Antennas"
-  },
-  {
-    "title": "Scala for the Impatient",
-    "isbn13": "9780138033651",
-    "year": 2022,
-    "author": "Horstmann, Cay S.",
-    "category": "Programming Languages"
   },
   {
     "title": "Scholar's ABC of Electricity",
@@ -4376,13 +4070,6 @@
     "year": 2017,
     "author": "Aumasson, Jean-Philippe",
     "category": "Cyber Security"
-  },
-  {
-    "title": "Seven Languages in Seven Weeks: A Pragmatic Guide to Learning Programming Languages",
-    "isbn13": "9781934356593",
-    "year": 2010,
-    "author": "Tate, Bruce",
-    "category": "Programming Languages"
   },
   {
     "title": "Signals & Systems",
@@ -4455,13 +4142,6 @@
     "tags": [
       "History of Technology"
     ]
-  },
-  {
-    "title": "Spatial Structure and the Microcomputer: Selected Mathematical Techniques",
-    "isbn13": "9780333392843",
-    "year": 1987,
-    "author": "Barrett, A.N.; Mackay, Alan L.",
-    "category": "Applied Mathematics"
   },
   {
     "title": "Special Relativity and Classical Field Theory: The Theoretical Minimum",
@@ -4562,13 +4242,6 @@
     ]
   },
   {
-    "title": "Subfiles in Free-Format RPG",
-    "isbn13": "9781583470947",
-    "year": 2011,
-    "author": "Vandever, Kevin",
-    "category": "Mainframes"
-  },
-  {
     "title": "Superheavy Making and Breaking the Periodic Table",
     "isbn13": "9781472953926",
     "year": 2021,
@@ -4600,13 +4273,6 @@
     "category": "Networking"
   },
   {
-    "title": "TCP/IP Sockets in C#",
-    "isbn13": "9780124660519",
-    "year": 2004,
-    "author": "Makofske, David; Donahoo, Michael J.; Calvert, Kenneth L.",
-    "category": "Networking"
-  },
-  {
     "title": "Technology in the Ancient World",
     "isbn10": "0880298936",
     "year": 1992,
@@ -4630,25 +4296,11 @@
     "category": "Earth and Ocean Science"
   },
   {
-    "title": "Testing Java Microservices",
-    "isbn13": "9781617292897",
-    "year": 2018,
-    "author": "Alex Soto Bueno; Andy Gumbrecht; Jason Porter",
-    "category": "Programming Languages"
-  },
-  {
     "title": "The Aeneid",
     "isbn13": "9780451531179",
     "year": 2009,
     "author": "Virgil",
     "category": "Classical and Epic Literature"
-  },
-  {
-    "title": "The Agentic AI Bible",
-    "isbn13": "9798296391360",
-    "year": 2025,
-    "author": "Thomas R. Caldwell",
-    "category": "AI and Data Science"
   },
   {
     "title": "The Alchemist",
@@ -4719,13 +4371,6 @@
   {
     "title": "The AS/400 & IBM i RPG & RPGIV Programming Guide",
     "isbn13": "9780998268316",
-    "year": 2016,
-    "author": "Kelly, Brian W.",
-    "category": "Mainframes"
-  },
-  {
-    "title": "The AS/400 and IBM i Pocket Developers Guide",
-    "isbn13": "9780998084879",
     "year": 2016,
     "author": "Kelly, Brian W.",
     "category": "Mainframes"
@@ -4831,13 +4476,6 @@
     "category": "History of Computing"
   },
   {
-    "title": "The Crest of the Peacock: Non-European Roots of Mathematics",
-    "isbn13": "9780691135267",
-    "year": 2010,
-    "author": "Joseph, George Gheverghese",
-    "category": "History of Mathematics"
-  },
-  {
     "title": "The Crusades: The Authoritative History of the War for the Holy Land",
     "isbn13": "9780060787295",
     "year": 2011,
@@ -4856,13 +4494,6 @@
     "year": 2012,
     "author": "Daylight, Edgar G.; Wirth, Niklaus; Hoare, Tony; Liskov, Barbara; Naur, Peter",
     "category": "History of Computing"
-  },
-  {
-    "title": "The Definitive ANTLR 4 Reference",
-    "isbn13": "9781934356999",
-    "year": 2013,
-    "author": "Parr, Terence",
-    "category": "Compilers, Interpreters, and Operating Systems"
   },
   {
     "title": "The Design of the UNIX Operating System",
@@ -5197,25 +4828,11 @@
     "category": "Mechanical Engineering"
   },
   {
-    "title": "The Modern RPG IV Language",
-    "isbn13": "9781583470640",
-    "year": 2006,
-    "author": "Robert Cozzi",
-    "category": "Mainframes"
-  },
-  {
     "title": "The Nag Hammadi Scriptures",
     "isbn13": "9780061626005",
     "year": 2009,
     "author": "Meyer, Marvin",
     "category": "Religion and Mythology"
-  },
-  {
-    "title": "The Nature of Code: Simulating Natural Systems with Processing",
-    "isbn13": "9780985930806",
-    "year": 2012,
-    "author": "Shiffman, Daniel",
-    "category": "Game Development, Graphics, and Audio"
   },
   {
     "title": "The Navajo Language",
@@ -5323,13 +4940,6 @@
     "category": "Fiction"
   },
   {
-    "title": "The Ray Tracer Challenge: A Test-Driven Guide to Your First 3D Renderer",
-    "isbn13": "9781680502718",
-    "year": 2019,
-    "author": "Jamis Buck",
-    "category": "Game Development, Graphics, and Audio"
-  },
-  {
     "title": "The Rexx Language: A Practical Approach to Programming",
     "isbn13": "9780137806515",
     "year": 1990,
@@ -5362,6 +4972,12 @@
     "tags": [
       "History of Technology"
     ]
+  },
+  {
+    "title": "The Theory of Plasma Waves",
+    "year": 1962,
+    "author": "Thomas Howard Stix",
+    "category": "Plasma and Fusion Physics"
   },
   {
     "title": "The Tibetan Book of the Dead: First Complete Translation ",
@@ -5487,6 +5103,15 @@
     "author": "Haüy",
     "category": "Electrical Engineering",
     "language": "French",
+    "tags": [
+      "Antiquarian"
+    ]
+  },
+  {
+    "title": "Transformers for Single and Multiphase Currents",
+    "year": 1896,
+    "author": "Gisbert Kapp",
+    "category": "Electromagnetism",
     "tags": [
       "Antiquarian"
     ]
@@ -5622,13 +5247,6 @@
     "category": "Compilers, Interpreters, and Operating Systems"
   },
   {
-    "title": "Unlocking Data with Generative AI and RAG Enhance generative AI systems by integrating internal data with large language models using RAG",
-    "isbn13": "9781835887905",
-    "year": 2024,
-    "author": "Keith Bourne",
-    "category": "AI and Data Science"
-  },
-  {
     "title": "Vacuum-tube and Semiconductor Electronics",
     "year": 1958,
     "author": "Millman",
@@ -5661,27 +5279,6 @@
     "year": 2005,
     "author": "David Alan Grier",
     "category": "History of Computing"
-  },
-  {
-    "title": "Wicked Cool Ruby Scripts",
-    "isbn13": "9781593271824",
-    "year": 2008,
-    "author": "Pugh, Steve",
-    "category": "Programming Languages"
-  },
-  {
-    "title": "Writing A Compiler In Go",
-    "isbn13": "9783982016108",
-    "year": 2018,
-    "author": "Ball, Thorsten",
-    "category": "Compilers, Interpreters, and Operating Systems"
-  },
-  {
-    "title": "Writing Compilers and Interpreters",
-    "isbn13": "9780471113539",
-    "year": 1996,
-    "author": "Mak, Ronald",
-    "category": "Compilers, Interpreters, and Operating Systems"
   },
   {
     "title": "XSLT Cookbook",

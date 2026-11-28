@@ -2,7 +2,7 @@ const { test, expect } = require('@playwright/test');
 const AxeBuilder = require('@axe-core/playwright').default;
 
 const pages = [
-  ['/', 'I like learning, experimenting, and building as I go.'],
+  ['/', 'I want to understand how things work, down to the electron.'],
   ['/projects/', 'Projects'],
   ['/bytes/', 'Bytes'],
   ['/about/', 'About'],

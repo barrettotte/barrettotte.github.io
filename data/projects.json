@@ -992,15 +992,9 @@
   },
   {
     "name": "agartha-16",
-    "desc": "Verilog implementation of AGARTHA-16 CPU core. (part of monorepo)",
-    "date": "2025-02",
-    "languages": ["verilog"]
-  },
-  {
-    "name": "agartha-16",
-    "desc": "Assembler for AGARTHA-16 assembly. (part of monorepo)",
+    "desc": "Assembler and RTL CPU core for AGARTHA-16 system (abandoned)",
     "date": "2025-04",
-    "languages": ["python"]
+    "languages": ["python", "verilog"]
   },
   {
     "name": "c64-tea",
@@ -1093,13 +1087,6 @@
     "featured": true
   },
   {
-    "name": "fishtank-userscript",
-    "url": "https://github.com/barrettotte/fishtank-userscript",
-    "desc": "UserScript to tweak/add features to fishtank.live (Season 5 update)",
-    "date": "2026-03",
-    "languages": ["javascript"]
-  },
-  {
     "name": "fishtank-roku-app",
     "url": "https://github.com/barrettotte/fishtank-roku-app",
     "desc": "A basic app for watching Fishtank.live on Roku (unofficial)",
@@ -1135,5 +1122,19 @@
     "desc": "Tree-sitter grammars for IBM i languages: RPGLE, RPG/400, CL, DDS, and more",
     "date": "2026-08",
     "languages": ["javascript", "treesitter"]
+  },
+  {
+    "name": "alkahest",
+    "url": "https://github.com/barrettotte/alkahest",
+    "desc": "A containerized publishing engine for turning Quarto Markdown into HTML, EPUB, and Typst PDF books",
+    "date": "2026-08",
+    "languages": ["python", "typst", "lua"]
+  },
+  {
+    "name": "praxis",
+    "url": "https://github.com/barrettotte/praxis",
+    "desc": "An Amazon Bedrock and AgentCore app that uses personal evidence to recommend projects",
+    "date": "2026-09",
+    "languages": ["python", "typescript", "hcl"]
   }
 ]
